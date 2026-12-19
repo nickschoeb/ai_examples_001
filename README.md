@@ -52,6 +52,9 @@ A retro 2D arcade spaceship shooter built to run **100% offline** in any modern 
 1. Download this repository (or just the [`ex_001_webgamespaceship`](./ex_001_webgamespaceship) folder).
 2. Double-click `index.html` to open it directly in any web browser—no web server or internet connection required.
 
+#### Note for Instructors
+1. The standalone html version runs on Brightspace depending on your institutions settings
+
 ---
 
 ## Using This Repository for Study
