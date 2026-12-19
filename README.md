@@ -3,7 +3,9 @@ AI Examples 001
 
 ## Purpose
 Teaching - showing prompts and output
+
 In some courses, AI assisted programming will be taught
+
 These will serve as examples for lecture and study
 
 ## Directory and Notes
