@@ -1,0 +1,72 @@
+================================================================================
+GALACTIC 2048 — VERSION 1 (v1) DOCUMENTATION
+================================================================================
+Date: December 18, 2026
+Folder Contents (v1/):
+  - index.html        : Offline HTML5 arcade cabinet shell and touch/keyboard UI
+  - style.css         : Retro CRT arcade bezel styling and responsive layout
+  - sprites.js        : Pixel-art sprites and 5x7 arcade bitmap font renderer
+  - audio.js          : Procedural offline 8-bit Web Audio API synthesizer
+  - game.js           : Core 60 FPS 2D retro arcade engine & 2->2048 chain logic
+  - documentation.txt : Prompt, AI output, and AI-use citation (this file)
+
+================================================================================
+1. ORIGINAL USER PROMPT
+================================================================================
+make a game playable entirely in the browser with no need for network so completely offline, make it a retro arcade 2D game, spaceships shooting alien enemies but when the enemies explode they show a number starting at 2 which then gets multiplied by 2 until it reaches 2048
+
+================================================================================
+2. AI OUTPUT
+================================================================================
+I've created GALACTIC 2048, a 100% offline retro 2D arcade space shooter in your workspace. Since you took control of the browser tab to try it directly, I paused automated browser testing and left the local preview server (http://127.0.0.1:8765/index.html) running for that tab.
+
+Files Created (now organized inside v1/):
+- index.html — Retro arcade cabinet layout, canvas container, cabinet buttons, and touch controls (works directly via file:// with classic <script> tags—no server or internet required).
+- style.css — Arcade bezel styling, pixelated canvas scaling, optional CRT scanlines/vignette, and responsive mobile controls.
+- sprites.js — Custom pixel-art sprites (starfighter with banking frames, escort wingmen, 4 animated alien enemy classes including a Dreadnought Boss, power-up capsules) plus an offline 5x7 arcade bitmap font renderer.
+- audio.js — Procedural offline 8-bit Web Audio synthesizer for lasers, explosions, escalating 2 -> 2048 chimes, a 2048 NOVA fanfare, and toggleable chiptune background music.
+- game.js — 60 FPS arcade engine with Galaga-style entry swoops, diving attacks, boss waves every 3rd stage, Wingman/Spread/Shield power-ups, and offline localStorage high scores.
+
+Core 2 -> 2048 Mechanic:
+- Each destroyed alien explodes with a floating pixel-art number starting at 2 and doubling on every kill (2 -> 4 -> 8 -> 16 -> 32 -> 64 -> 128 -> 256 -> 512 -> 1024 -> 2048), tracked on the top LED progression bar.
+- Reaching 2048 triggers a screen-clearing 2048 NOVA shockwave that vaporizes enemy bullets and holds kills at 2048 until you take an unshielded hull hit (which resets the chain back to 2; Barrier Shields protect your streak).
+
+Controls:
+- Move: Arrow keys or WASD (or click/drag on the canvas)
+- Fire: Space, Z, or J
+- Pause: P or Esc
+- Audio / CRT: M (SFX), B (BGM), C (CRT scanlines)
+
+To play completely offline anytime, just double-click index.html in your browser. Let me know if you'd like any tweaks to the difficulty, visuals, audio, or 2048 reset behavior (or if you want me to stop the local preview server).
+
+================================================================================
+3. FOLLOW-UP PACKAGING PROMPT
+================================================================================
+put this into a folder called v1, also include the prompt and your output here in a text file called documentation, add a citation for the AI use
+
+================================================================================
+4. CITATION FOR AI USE
+================================================================================
+Attribution Notice:
+  This game (GALACTIC 2048, v1), including its HTML, CSS, JavaScript game
+  engine, pixel-art sprite matrices, bitmap font renderer, procedural Web Audio
+  synthesizer, and this documentation file, was generated with assistance from
+  Google Antigravity, an agentic AI assistant developed by Google DeepMind
+  powered by Gemini, on December 18, 2026, in response to the user prompts
+  documented above.
+
+APA 7th Edition Style:
+  Google DeepMind. (2026, December 18). Antigravity (Gemini) [Agentic AI
+  assistant]. Response to prompt requesting an offline retro 2D browser arcade
+  shooter (GALACTIC 2048, v1). https://deepmind.google/
+
+MLA 9th Edition Style:
+  "make a game playable entirely in the browser with no need for network so
+  completely offline..." prompt. Antigravity, powered by Gemini, Google
+  DeepMind, 18 Dec. 2026.
+
+IEEE Style:
+  Google DeepMind, "Antigravity (Gemini)," Agentic AI assistant, Dec. 18, 2026.
+  [Used to generate source code, pixel sprites, procedural audio, and
+  documentation for GALACTIC 2048 v1].
+================================================================================
