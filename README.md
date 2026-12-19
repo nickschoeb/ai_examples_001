@@ -30,6 +30,10 @@ This repository is a teaching collection designed to show **both the prompts and
 
 ### [`ex_001_webgamespaceship`](./ex_001_webgamespaceship) — GALACTIC 2048
 
+<p align="center">
+  <img src="./ex_001_webgamespaceship/gameplay.gif" alt="GALACTIC 2048 retro arcade gameplay showing alien explosions doubling from 2 to 2048" width="360">
+</p>
+
 A retro 2D arcade spaceship shooter built to run **100% offline** in any modern browser. Shooting alien enemies triggers escalating explosion numbers that double on every kill (`2 → 4 → 8 → … → 2048`).
 
 - **Prompting Workflow:** 1 prompt to generate the playable game, plus follow-up prompts to organize files, verify contents, and generate documentation/citations
