@@ -55,6 +55,25 @@ A retro 2D arcade spaceship shooter built to run **100% offline** in any modern 
 #### Note for Instructors
 1. The standalone html version runs on Brightspace depending on your institutions settings
 
+### [`ex_002_antigravity_remote_project_setup`](./ex_002_antigravity_remote_project_setup) — Cross-Platform Google Drive Permissions Skill
+
+This is an example of an *.md file you can use when setting up projects uniformly. I prefer to set up a dedicated folder for each project to isolate and organize. `read` is a folder which should remain immutable, `write` is a folder which the AI can use as needed, and `recylce_bin` is a safe guard against losing anything especially when letting the agentic stuff run a little more free.
+
+A reusable, **cross-platform Antigravity skill** (portable across Antigravity Web/Remote Agents, Desktop App, Mobile, and CLI) developed interactively and persisted with `/learn`. It defines a repeatable, cross-project permission boundary for AI agents working with Google Drive:
+
+- **Strict Project Scope:** Confines all `gdrive` activity to the current project's designated Drive folder.
+- **Immutable `read/` Folder:** Restricts the agent to `gdrive readonly` operations on user-supplied source files (any edits must be saved as new copies in `write/`).
+- **Writable `write/` Folder + `recycle_bin/`:** Allows creating, editing, organizing, and soft-deleting files inside `write/` by moving deleted items into `write/recycle_bin/` and notifying the user, without permanently purging files.
+- **Prompting Workflow:** Created iteratively while setting up a remote project, refined for cross-project reuse (stripping all project-specific IDs), and persisted via `/learn`.
+- **Format & Tools:** Antigravity `SKILL.md` (Markdown with YAML frontmatter) + `gdrive` CLI conventions
+- **Tool & Surface:** Antigravity (Remote Agents / Web)
+- **Skill File:** See [`ex_002_antigravity_remote_project_setup/gdrive_project_permissions.md`](./ex_002_antigravity_remote_project_setup/gdrive_project_permissions.md)
+
+#### How to Use This Skill in Antigravity
+1. Save or upload [`gdrive_project_permissions.md`](./ex_002_antigravity_remote_project_setup/gdrive_project_permissions.md) as a skill (`SKILL.md`) in Antigravity—either via **Plugins > Skills > `+` (Add Skill)** for cross-platform account-level reuse, or as `.agents/skills/gdrive-project-permissions/SKILL.md` inside a workspace/repository.
+2. Connect a project's Google Drive folder with `read/`, `write/`, and `write/recycle_bin/` subfolders.
+3. The skill activates across Antigravity surfaces whenever the agent browses, edits, or sets up Google Drive folders for a project.
+
 ---
 
 ## Using This Repository for Study
