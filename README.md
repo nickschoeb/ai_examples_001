@@ -23,6 +23,8 @@ This repository is a teaching collection designed to show **both the prompts and
 | # | Example | Description | Stack | Prompts | Tool & Model | Docs |
 | :---: | :--- | :--- | :--- | :---: | :--- | :---: |
 | **001** | [`ex_001_webgamespaceship`](./ex_001_webgamespaceship) | Offline retro 2D arcade spaceship shooter (`GALACTIC 2048`) | HTML, CSS, JS | 1 code + follow-ups | Antigravity · Gemini Neon Extra High | [`documentation.txt`](./ex_001_webgamespaceship/documentation.txt) |
+| **002** | [`ex_002_antigravity_remote_project_setup`](./ex_002_antigravity_remote_project_setup) | Cross-platform Antigravity skill enforcing scoped Google Drive `read/` + `write/` + `recycle_bin/` permissions | Markdown (Antigravity Skill), `gdrive` CLI | Interactive setup + `/learn` | Antigravity (Remote Agents) | [`gdrive_project_permissions.md`](./ex_002_antigravity_remote_project_setup/gdrive_project_permissions.md) |
+
 
 ---
 
