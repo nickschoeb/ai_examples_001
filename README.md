@@ -10,7 +10,7 @@
 
 ## Purpose
 
-This repository is a teaching collection designed to show **both the prompts and the resulting outputs** from AI-assisted software development sessions.
+This repository is a teaching collection designed to show **both the prompts and the resulting outputs** from AI-assisted software development sessions. There will also be miscellaneous *.md, *.json, *.jsonl, and other files related to using AI.
 
 - Built for courses covering **AI-assisted programming**
 - Serves as concrete, inspectable examples for **lectures, walkthroughs, and self-study**
